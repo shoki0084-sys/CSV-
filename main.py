@@ -2,25 +2,24 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-def main() -> None:
+def input_date() -> str:
     """
-    CSVファイルからデータを読み込み、
-    - 円グラフ
-
-    
-    - 棒グラフ
-    - ヒストグラム
-    を作成して画面に表示します。
-
-    下の「設定」部分を、ご自身の CSV に合わせて変更してください。
+    日付を入力して
     """
+    date_str = input("日付を入力してください (例: 2024-06-18): ")
+    return date_str
+- ヒストグラム      
+を作成して画面に表示します。
 
-    # ======== 設定（ここを書き換えてください）========
-    # CSVファイルのパス（同じフォルダにある場合はファイル名だけでOK）
-    csv_path = "score_results.csv"  # 例: "score_results.csv"
+下の「設定」部分を、ご自身の CSV に合わせて変更してください。
+"""
+
+# ======== 設定（ここを書き換えてください）========
+# CSVファイルのパス（同じフォルダにある場合はファイル名だけでOK）
+csv_path = "score_results.csv"  # 例: "score_results.csv"
 
     # 円グラフ・棒グラフで使う「所属」列
-    belong_column = "所属"          # CSV内の「所属」列名
+    belong_column = "所属"          # CSV内の「所属」列名   
 
     # ヒストグラムで使う数値列（例: テストの点数など）
     score_column = "点数"           # CSV内の数値列名
