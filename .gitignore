@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# グラフ画像（生成されるファイル）
+*.png
+*.jpg
+*.jpeg
+
+# CSVファイル（個人情報が含まれる可能性があるため）
+# score_results.csv
+
